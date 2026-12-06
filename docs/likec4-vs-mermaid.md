@@ -60,7 +60,7 @@ Essas constatações são **evidências do repositório e dos workflows**, não 
 
 ### Decisão adotada neste laboratório
 
-**Manter Mermaid + LikeC4 em paralelo com responsabilidades explícitas.** O LikeC4 concentra os elementos estruturais compartilhados e oferece navegação no [site publicado](https://rodri-oliveira-dev.github.io/c4-inventory-architecture-lab/); os capítulos Mermaid preservam o detalhamento textual, as sequências e a visão UML de código. Isso permite comparação didática **sem afirmar que uma DSL substitui integralmente a outra**.
+**Manter Mermaid + LikeC4 em paralelo com responsabilidades explícitas.** O LikeC4 concentra os elementos estruturais compartilhados e oferece navegação no [site publicado](https://rodrioliveira.com/c4-inventory-architecture-lab/); os capítulos Mermaid preservam o detalhamento textual, as sequências e a visão UML de código. Isso permite comparação didática **sem afirmar que uma DSL substitui integralmente a outra**.
 
 O custo aceito é a **sincronização editorial manual**. Para reduzir divergência, qualquer PR que mude ator, fronteira, relacionamento, tecnologia ou regra funcional deve revisar o modelo LikeC4, as vistas impactadas, os diagramas Mermaid e, quando necessário, os ADRs. As verificações automatizadas devem passar, mas o autor e o revisor continuam responsáveis pela consistência **semântica**.
 
@@ -80,7 +80,7 @@ O site estático é publicado pelo workflow [LikeC4 Site](../.github/workflows/l
 4. `registrarSaida`: saída de 10 unidades de `SKU-001`, saldo 15 → 5, com commit antes da resposta.
 5. `entregarAlerta`: processamento posterior da outbox e alternativa de falha/timeout.
 
-**Site interativo publicado:** [C4 Inventory Architecture Lab no GitHub Pages](https://rodri-oliveira-dev.github.io/c4-inventory-architecture-lab/). O deploy da etapa 5 foi concluído com sucesso pelo [workflow LikeC4 Site](https://github.com/rodri-oliveira-dev/c4-inventory-architecture-lab/actions/runs/42922493495).
+**Site interativo publicado:** [C4 Inventory Architecture Lab no GitHub Pages](https://rodrioliveira.com/c4-inventory-architecture-lab/). O deploy da etapa 5 foi concluído com sucesso pelo [workflow LikeC4 Site](https://github.com/rodri-oliveira-dev/c4-inventory-architecture-lab/actions/runs/42922493495).
 
 ## Consistência e governança
 
