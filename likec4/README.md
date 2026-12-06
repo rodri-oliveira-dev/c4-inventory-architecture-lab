@@ -2,7 +2,7 @@
 
 Este diretório inicia uma **segunda representação do mesmo sistema** descrito nos quatro níveis [Mermaid](../docs/README.md). Aqui, o LikeC4 modela **elementos e relações uma única vez** e constrói visualizações derivadas, sem criar novos serviços de software ou outra arquitetura.
 
-**Estado atual:** etapa **5 de 5** da trilha LikeC4. As três visões estruturais de [Contexto, Contêineres](visoes-contexto-conteineres.md) e [Componentes da API](visao-componentes.md) convivem com dois [fluxos dinâmicos em sequência](fluxos-dinamicos.md). O [site interativo LikeC4](https://rodri-oliveira-dev.github.io/c4-inventory-architecture-lab/) é preparado pelo workflow de Pages; estará disponível quando o deploy da `main` for confirmado. O nível 4 (Code) e os diagramas de sequência originais permanecem em Mermaid; LikeC4 **não gera automaticamente** os capítulos Mermaid.
+**Estado atual:** etapa **5 de 5** da trilha LikeC4. As três visões estruturais de [Contexto, Contêineres](visoes-contexto-conteineres.md) e [Componentes da API](visao-componentes.md) convivem com dois [fluxos dinâmicos em sequência](fluxos-dinamicos.md). O [site interativo LikeC4](https://rodrioliveira.com/c4-inventory-architecture-lab/) é preparado pelo workflow de Pages; estará disponível quando o deploy da `main` for confirmado. O nível 4 (Code) e os diagramas de sequência originais permanecem em Mermaid; LikeC4 **não gera automaticamente** os capítulos Mermaid.
 
 ## Estrutura
 
@@ -35,7 +35,7 @@ npm run likec4:build:pages
 
 O comando `likec4:dev` inicia uma prévia interativa local (porta padrão 5173). O comando `likec4:validate` verifica o modelo de referência. Para formatar os arquivos `.c4`, use `npm run likec4:format`.
 
-A [versão leve para iPhone](https://rodri-oliveira-dev.github.io/c4-inventory-architecture-lab/mobile/) não executa o motor visual do LikeC4: mostra os seis diagramas Mermaid pré-renderizados como SVG, com link de retorno à experiência completa. Um redirecionamento executado antes dos bundles do LikeC4 seleciona esse modo em telas iOS compactas; `?full=1` desativa o redirecionamento. Consulte [compatibilidade mobile](../docs/compatibilidade-mobile.md) e suas limitações.
+A [versão leve para iPhone](https://rodrioliveira.com/c4-inventory-architecture-lab/mobile/) não executa o motor visual do LikeC4: mostra os seis diagramas Mermaid pré-renderizados como SVG, com link de retorno à experiência completa. Um redirecionamento executado antes dos bundles do LikeC4 seleciona esse modo em telas iOS compactas; `?full=1` desativa o redirecionamento. Consulte [compatibilidade mobile](../docs/compatibilidade-mobile.md) e suas limitações.
 
 O workflow [Documentation Quality](../.github/workflows/docs-quality.yml) valida o modelo LikeC4 após instalar as dependências npm. O novo [LikeC4 Site](../.github/workflows/likec4-pages.yml) compila o site em PRs e, após merge na `main`, publica a versão estática no GitHub Pages. A [comparação Mermaid vs. LikeC4](../docs/likec4-vs-mermaid.md) explica publicação, limites e configuração de Pages.
 

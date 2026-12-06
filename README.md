@@ -110,9 +110,9 @@ Essas escolhas **não são recomendações universais** nem evidência de sistem
 **Você não precisa instalar nada para estudar este laboratório.** Há duas formas complementares de explorar o **mesmo Sistema de Gestão de Estoque**:
 
 - **[Ler os diagramas Mermaid no GitHub](docs/01-contexto.md):** siga os capítulos dos quatro níveis, com diagramas embutidos no Markdown e explicações sobre cada decisão de modelagem. É a opção recomendada para quem está começando.
-- **[Explorar o site interativo LikeC4](https://rodri-oliveira-dev.github.io/c4-inventory-architecture-lab/):** navegue do **Contexto** aos **Contêineres** e aos **Componentes da API**, ampliando progressivamente a mesma arquitetura. O site também apresenta dois fluxos dinâmicos: registro da saída e entrega do alerta.
+- **[Explorar o site interativo LikeC4](https://rodrioliveira.com/c4-inventory-architecture-lab/):** navegue do **Contexto** aos **Contêineres** e aos **Componentes da API**, ampliando progressivamente a mesma arquitetura. O site também apresenta dois fluxos dinâmicos: registro da saída e entrega do alerta.
 
-**Em dispositivos móveis:** se a visualização interativa não funcionar bem, abra a [versão leve com seis diagramas SVG](https://rodri-oliveira-dev.github.io/c4-inventory-architecture-lab/mobile/). Ela inclui os quatro níveis e dois fluxos de sequência, mas **não** oferece a navegação interativa do LikeC4. Consulte as [limitações de compatibilidade](docs/compatibilidade-mobile.md).
+**Em dispositivos móveis:** se a visualização interativa não funcionar bem, abra a [versão leve com seis diagramas SVG](https://rodrioliveira.com/c4-inventory-architecture-lab/mobile/). Ela inclui os quatro níveis e dois fluxos de sequência, mas **não** oferece a navegação interativa do LikeC4. Consulte as [limitações de compatibilidade](docs/compatibilidade-mobile.md).
 
 ### Qual é a diferença entre Mermaid e LikeC4?
 
@@ -126,7 +126,7 @@ O **C4 é o modelo de arquitetura**, enquanto Mermaid e LikeC4 são ferramentas 
 | **Fluxos dinâmicos** | Diagramas de sequência nos capítulos. | Duas visões dinâmicas que reutilizam os participantes do modelo. |
 | **Como explorar** | Leitura guiada e links entre documentos no GitHub. | Navegação visual interativa no site publicado. |
 
-**Como comparar na prática:** leia primeiro o [Contexto em Mermaid](docs/01-contexto.md) e depois abra a visão inicial do [site LikeC4](https://rodri-oliveira-dev.github.io/c4-inventory-architecture-lab/). Observe que os atores, os sistemas externos e a fronteira do sistema continuam os mesmos. Repita o exercício nos níveis de [Contêineres](docs/02-containers.md) e [Componentes](docs/03-componentes.md).
+**Como comparar na prática:** leia primeiro o [Contexto em Mermaid](docs/01-contexto.md) e depois abra a visão inicial do [site LikeC4](https://rodrioliveira.com/c4-inventory-architecture-lab/). Observe que os atores, os sistemas externos e a fronteira do sistema continuam os mesmos. Repita o exercício nos níveis de [Contêineres](docs/02-containers.md) e [Componentes](docs/03-componentes.md).
 
 **Importante:** os modelos Mermaid e LikeC4 são mantidos em paralelo; **um não é gerado automaticamente a partir do outro**. A consistência entre os dois precisa ser revisada quando a arquitetura muda. Para entender os critérios de escolha, os trade-offs e as limitações observadas, consulte [Mermaid vs. LikeC4](docs/likec4-vs-mermaid.md).
 
