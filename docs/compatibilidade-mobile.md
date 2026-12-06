@@ -1,10 +1,10 @@
 # Compatibilidade mobile do site LikeC4
 
-O [site de arquitetura](https://rodri-oliveira-dev.github.io/c4-inventory-architecture-lab/) usa a interface interativa do LikeC4 para contexto, contêineres, componentes e fluxos. Foi observado no iPhone um encerramento repetido da página no navegador embutido do ChatGPT, antes de ser possível explorar o modelo. **Esse sintoma não identifica por si só a causa**: pode estar associado a recursos do processo WebKit, memória ou um defeito de renderização específico. Não há registro de console ou reprodução automatizada num iPhone para estabelecer diagnóstico definitivo.
+O [site de arquitetura](https://rodrioliveira.com/c4-inventory-architecture-lab/) usa a interface interativa do LikeC4 para contexto, contêineres, componentes e fluxos. Foi observado no iPhone um encerramento repetido da página no navegador embutido do ChatGPT, antes de ser possível explorar o modelo. **Esse sintoma não identifica por si só a causa**: pode estar associado a recursos do processo WebKit, memória ou um defeito de renderização específico. Não há registro de console ou reprodução automatizada num iPhone para estabelecer diagnóstico definitivo.
 
 ## Alternativa de baixo consumo
 
-O endereço [**/mobile/**](https://rodri-oliveira-dev.github.io/c4-inventory-architecture-lab/mobile/) disponibiliza uma página **sem JavaScript** com seis diagramas SVG:
+O endereço [**/mobile/**](https://rodrioliveira.com/c4-inventory-architecture-lab/mobile/) disponibiliza uma página **sem JavaScript** com seis diagramas SVG:
 
 | Seção | Fonte original |
 | --- | --- |
@@ -23,8 +23,8 @@ A interface leve **não substitui o LikeC4**: não apresenta drill-down interati
 
 - **iPhone e iPad em telas até 820 CSS px**: um script mínimo no início do `index.html` redireciona para `/mobile/` **antes dos bundles interativos**. Se o endereço original contiver uma das IDs de visão na hash, a alternativa tenta posicionar na seção correspondente.
 - **Outros aparelhos e desktop**: a aplicação LikeC4 original continua sendo carregada normalmente.
-- **Forçar a experiência completa no iPhone**: abrir [`/?full=1#/`](https://rodri-oliveira-dev.github.io/c4-inventory-architecture-lab/?full=1#/) ou usar o link na página leve. Esse parâmetro desativa o redirecionamento; o navegador pode continuar apresentando a falha original.
-- **Acesso direto à versão leve**: [`/mobile/`](https://rodri-oliveira-dev.github.io/c4-inventory-architecture-lab/mobile/), inclusive em Android e desktop, sem depender de detecção de dispositivo.
+- **Forçar a experiência completa no iPhone**: abrir [`/?full=1#/`](https://rodrioliveira.com/c4-inventory-architecture-lab/?full=1#/) ou usar o link na página leve. Esse parâmetro desativa o redirecionamento; o navegador pode continuar apresentando a falha original.
+- **Acesso direto à versão leve**: [`/mobile/`](https://rodrioliveira.com/c4-inventory-architecture-lab/mobile/), inclusive em Android e desktop, sem depender de detecção de dispositivo.
 
 O parâmetro `utm_source` que pode aparecer em links compartilhados é independente da seleção da versão leve.
 
